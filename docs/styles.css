@@ -50,6 +50,13 @@ body {
   margin-bottom: 18px;
 }
 
+.lang-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
 .nav a,
 .button {
   display: inline-block;
@@ -64,6 +71,22 @@ body {
 .nav a.secondary,
 .button.secondary {
   background: linear-gradient(180deg, #9347ff, #6a23d2);
+}
+
+.lang-link {
+  display: inline-block;
+  color: var(--text);
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 700;
+}
+
+.lang-link.active {
+  background: rgba(54, 214, 255, 0.18);
+  border-color: rgba(54, 214, 255, 0.48);
 }
 
 .eyebrow {
@@ -125,4 +148,8 @@ code {
   margin-top: 22px;
   color: var(--muted);
   font-size: 14px;
+}
+
+a {
+  color: var(--cyan);
 }
